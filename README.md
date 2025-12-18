@@ -1,12 +1,22 @@
-# SECRET-CODE-GENERATOR
-Secret Code Generator using Caesar Cipher in Python
-#---------------------------------------------------
+# 🔐 Secret Code Generator
 
-This Python program encodes and decodes messages using Caesar Cipher.
-It supports uppercase, lowercase letters, and ignores special characters.
+This project is a Python-based Secret Code Generator.
+It encodes and decodes messages using a Caesar Cipher technique.
 
-## Features
-- Encode message
-- Decode message
+## 📌 Features
+- Encode messages
+- Decode messages
+- Supports uppercase & lowercase letters
+- Ignores spaces and symbols
 - Menu-driven program
-- Alphabet wrap-around handling
+
+## 🧪 Example
+Input:
+Hello World  
+Shift: 3  
+
+Output:
+Khoor Zruog
+
+## 📁 Files
+- `secret_code_generator.py` → Main Python program
