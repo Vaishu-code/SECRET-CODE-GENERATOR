@@ -20,3 +20,6 @@ Khoor Zruog
 
 ## 📁 Files
 - `secret_code_generator.py` → Main Python program
+
+  RUN
+  python "Secret Code Generator(Caesar Cipher).py"
